@@ -1,0 +1,11 @@
+# Lock files Excel creates while a workbook is open
+~$*
+
+# Temporary and backup files
+*.tmp
+*.bak
+
+# Files Windows and macOS create in folders
+Thumbs.db
+desktop.ini
+.DS_Store
